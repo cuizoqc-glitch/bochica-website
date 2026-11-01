@@ -728,6 +728,7 @@ function openDish(card) {
     copyLangAttrs(nameEl, mName);
   } else {
     mName.textContent = '';
+    copyLangAttrs(document.createElement('span'), mName);
   }
 
   // Description
@@ -737,6 +738,7 @@ function openDish(card) {
     mDesc.style.display = '';
   } else {
     mDesc.textContent = '';
+    copyLangAttrs(document.createElement('span'), mDesc);
     mDesc.style.display = 'none';
   }
 
@@ -809,7 +811,9 @@ function trapFocusInModal(e) {
 
 function copyLangAttrs(src, dst) {
   ['data-fr', 'data-en', 'data-es'].forEach(attr => {
+    // Effacer l'attribut s'il manque sur la source : sinon setLang() remettrait le texte du plat précédent
     if (src.hasAttribute(attr)) dst.setAttribute(attr, src.getAttribute(attr));
+    else dst.removeAttribute(attr);
   });
 }
 
