@@ -17,8 +17,8 @@ Déployé sur **Vercel** via **GitHub** (100% web, aucune installation locale).
 Exportable vers **GoDaddy** (hébergement final) — fichiers statiques HTML/CSS/JS.
 
 ## 🔗 Liens
-- GitHub : https://github.com/bochicacafebistro-hash/bochica-website
-- Vercel : déploiement automatique à chaque commit
+- GitHub : https://github.com/cuizoqc-glitch/bochica-website (depuis le 2 déc. 2026 ; l'ancien dépôt bochicacafebistro-hash/bochica-website n'est plus branché à Vercel)
+- Vercel : projet **bochica-web** (équipe bochicacafebistro-hash's projects) — déploiement automatique à chaque push sur `main` du dépôt cuizoqc-glitch
 - Site actuel : https://bochicacafebistro.ca/
 - Commande en ligne : https://bochica.order-online.ai/
 - Réservations : https://widgets.libroreserve.com/WEB/QC017664192446445AC/book
@@ -348,6 +348,7 @@ Configurés dans `vercel.json` à la racine :
 - Medellín : « Version végé (19 $) : protéine à base de soya au lieu du bœuf et du chicharrón » (FR/EN/ES, carte + JSON-LD)
 - Cali 2.0 : nouvelle option végé à 19 $ : protéine à base de soya au lieu du poulet et du chorizo ; badge « Option végé » ajouté (`VEG_OPTION_DISHES` dans `main.js`)
 - FAQ (`tools/faq_data.py`) : le Bol Cali 2.0 ajouté aux plats offerts en version végétarienne. Cache `main.js?v=20261202a`. EN/ES régénérés
+- Vercel (bochica-web) rebranché sur le dépôt **cuizoqc-glitch/bochica-website** (GitHub Desktop pousse là maintenant) ; déployé et vérifié en ligne
 
 ### 27 octobre 2026 (g) — Catégories du menu : option 1 « boutons simples » (canevas « Catégories du menu »)
 - Boutons de catégories en texte seulement (icônes masquées), arrondis comme le reste du site : actif jaune, autres gris pâle `#f2f2f2`
