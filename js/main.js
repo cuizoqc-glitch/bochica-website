@@ -742,6 +742,16 @@ function openDish(card) {
     mDesc.style.display = 'none';
   }
 
+  // Option végé (encadré vert) : copie sous la description
+  const oldVeg = document.getElementById('dish-modal-veg');
+  if (oldVeg) oldVeg.remove();
+  const vegEl = card.querySelector('.menu-card-veg');
+  if (vegEl && mDesc) {
+    const v = vegEl.cloneNode(true);
+    v.id = 'dish-modal-veg';
+    mDesc.insertAdjacentElement('afterend', v);
+  }
+
   // Prix
   mPrice.textContent = priceEl ? priceEl.textContent : '';
 

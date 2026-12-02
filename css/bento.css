@@ -540,3 +540,20 @@ body::before { display: none !important; }
   #menu .menu-subsection-title { font-size: 22px !important; padding-top: 28px !important; }
 }
 @media (max-width: 900px) { .menu-cats { scroll-padding-inline: var(--pad); } }
+
+
+/* Option végé mise en évidence (Bol Medellín, Bol Cali 2.0) — 2 déc. 2026 */
+.menu-card-veg {
+  position: relative; display: block;
+  margin: 4px 0 0; padding: 8px 12px 8px 34px;
+  background: #e9f5df; border: 1px solid #b5d99a; border-radius: 10px;
+  color: #2b5216; font-family: var(--font-body); font-size: 13.5px; line-height: 1.45;
+}
+.menu-card-veg::before {
+  content: ""; position: absolute; left: 11px; top: 10px; width: 16px; height: 16px;
+  background: #3f7d1f;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96a1 1 0 0 1 1.8.84A14 14 0 0 1 21 12c0 5-4.5 8-8 8z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19.2 2.96a1 1 0 0 1 1.8.84A14 14 0 0 1 21 12c0 5-4.5 8-8 8z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.menu-card-veg strong { color: #1f4410; font-weight: 800; margin-right: 2px; }
+#dish-modal-veg { margin: 10px 0 4px; font-size: 14.5px; }

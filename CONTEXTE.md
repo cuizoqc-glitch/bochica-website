@@ -344,6 +344,10 @@ Configurés dans `vercel.json` à la racine :
 
 ## 📝 CHANGELOG
 
+### 2 décembre 2026 (b) — Option végé mise en évidence (encadré vert)
+- Bol Medellín et Bol Cali 2.0 : l'option végé n'est plus à la fin de la description ; elle est dans un encadré vert pâle avec une feuille (`<div class="menu-card-veg">` sous `.menu-card-desc`, texte FR/EN/ES avec « Option végé · 19 $ » en gras). Aussi recopié dans la modale du plat (`#dish-modal-veg`, `openDish()`). Pour l'ajouter à un autre plat : copier ce `div` dans sa carte
+- Style à la fin de `bento.css`. Cache `bento.css?v=20261202a` (index + privacy), `main.js?v=20261202b`. EN/ES régénérés. Description JSON-LD inchangée
+
 ### 2 décembre 2026 — Option végé détaillée : Bol Medellín et Bol Cali 2.0
 - Medellín : « Version végé (19 $) : protéine à base de soya au lieu du bœuf et du chicharrón » (FR/EN/ES, carte + JSON-LD)
 - Cali 2.0 : nouvelle option végé à 19 $ : protéine à base de soya au lieu du poulet et du chorizo ; badge « Option végé » ajouté (`VEG_OPTION_DISHES` dans `main.js`)
