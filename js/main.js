@@ -508,7 +508,7 @@ const OPTIONAL_GF_KEYWORDS = ['picada suprema', 'salchipapas', 'suprema'];
 // Sections qui reçoivent la mention Option végé / Végé
 const VEG_SECTIONS = ['tab-arepas'];
 // Plats hors de ces sections qui ont une version végé (badge Option végé)
-const VEG_OPTION_DISHES = ['bol medellín'];
+const VEG_OPTION_DISHES = ['bol medellín', 'bol cali'];
 // Plats déjà 100 % végétariens (mention Végé au lieu d'Option végé)
 const FULL_VEG_KEYWORDS = ['végétarien', 'vegetarien', 'vegetarian', 'vegetariano'];
 
@@ -684,7 +684,7 @@ function computeVegBadge(name) {
       es: 'Vegetariano'
     };
   }
-  // Option végé disponible pour les autres arepas farcies et le Bol Medellín
+  // Option végé disponible pour les autres arepas farcies, le Bol Medellín et le Bol Cali 2.0
   return {
     cls: 'badge-veg-opt',
     iconSvg: ICON_VEG,

@@ -60,9 +60,9 @@ FAQ = [
             "es": "¿Tienen opciones vegetarianas y sin gluten?",
         },
         "a": {
-            "fr": "Oui. La plupart de nos plats sont sans gluten (arepas de maïs, bandeja paisa, grillades) et sont identifiés dans le menu. Nos arepas farcies et le Bol Medellín existent en version végétarienne. Mentionnez vos allergies en commandant.",
-            "en": "Yes. Most of our dishes are gluten-free (corn arepas, bandeja paisa, grilled meats) and are marked on the menu. Our stuffed arepas and the Medellín Bowl come in a vegetarian version. Please tell us about any allergies when ordering.",
-            "es": "Sí. La mayoría de nuestros platos son sin gluten (arepas de maíz, bandeja paisa, parrilla) y están indicados en el menú. Nuestras arepas rellenas y el Bol Medellín existen en versión vegetariana. Avísanos de tus alergias al pedir.",
+            "fr": "Oui. La plupart de nos plats sont sans gluten (arepas de maïs, bandeja paisa, grillades) et sont identifiés dans le menu. Nos arepas farcies, le Bol Medellín et le Bol Cali 2.0 existent en version végétarienne. Mentionnez vos allergies en commandant.",
+            "en": "Yes. Most of our dishes are gluten-free (corn arepas, bandeja paisa, grilled meats) and are marked on the menu. Our stuffed arepas, the Medellín Bowl and the Cali Bowl 2.0 come in a vegetarian version. Please tell us about any allergies when ordering.",
+            "es": "Sí. La mayoría de nuestros platos son sin gluten (arepas de maíz, bandeja paisa, parrilla) y están indicados en el menú. Nuestras arepas rellenas, el Bol Medellín y el Bol Cali 2.0 existen en versión vegetariana. Avísanos de tus alergias al pedir.",
         },
     },
     {

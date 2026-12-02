@@ -193,7 +193,7 @@ Toutes sont englobées dans `<main id="main">`.
 - **Entrées** — Empanada, Soupe du jour, Arepa au fromage, Frites, Yuca frita, Arepa avec chicharrón / chorizo / morcilla (3 cartes), Guacamole (chips de plantain), Canastica, Patacones de la casa, Ailes, Picadita
 - **Arepas farcies** — Végétarienne (14$), Classique (15$), Mixte (17$)
 - ~~**Bols**~~ — onglet supprimé le 12 oct. 2026
-- **Repas** — Repas enfant, Hot-dog, Nachos, Patacón montañero, Salchipapas, Burger, Bol Medellín (21$, végé 19$), Bol Cali 2.0 (21$), Pollo asado, Bandeja paisa, Mojarra frita (ven.–dim.), Chuleta valluna, Churrasco, Picada, Suprema
+- **Repas** — Repas enfant, Hot-dog, Nachos, Patacón montañero, Salchipapas, Burger, Bol Medellín (21$, végé 19$), Bol Cali 2.0 (21$, végé 19$), Pollo asado, Bandeja paisa, Mojarra frita (ven.–dim.), Chuleta valluna, Churrasco, Picada, Suprema
 - **Extras** (dans la modale des arepas et repas) — Patacona (2) 2 · Arepa/Riz 3 · Haricots 3 · Guacamole 3 · Yuca (3) 4 · Chorizo 4 · Chicharrón 4 · Morcilla 4,25
 - **Breuvages / Cocktails / Bières / Desserts** — à valider contre le PDF (prochaine étape)
 
@@ -343,6 +343,11 @@ Configurés dans `vercel.json` à la racine :
 - ⚠️ La CSP utilise `'unsafe-inline'` pour scripts/styles (nécessaire pour les onclick et les `<style>` inline du `privacy.html`). À durcir plus tard via nonces si besoin (Vercel-specific).
 
 ## 📝 CHANGELOG
+
+### 2 décembre 2026 — Option végé détaillée : Bol Medellín et Bol Cali 2.0
+- Medellín : « Version végé (19 $) : protéine à base de soya au lieu du bœuf et du chicharrón » (FR/EN/ES, carte + JSON-LD)
+- Cali 2.0 : nouvelle option végé à 19 $ : protéine à base de soya au lieu du poulet et du chorizo ; badge « Option végé » ajouté (`VEG_OPTION_DISHES` dans `main.js`)
+- FAQ (`tools/faq_data.py`) : le Bol Cali 2.0 ajouté aux plats offerts en version végétarienne. Cache `main.js?v=20261202a`. EN/ES régénérés
 
 ### 27 octobre 2026 (g) — Catégories du menu : option 1 « boutons simples » (canevas « Catégories du menu »)
 - Boutons de catégories en texte seulement (icônes masquées), arrondis comme le reste du site : actif jaune, autres gris pâle `#f2f2f2`
