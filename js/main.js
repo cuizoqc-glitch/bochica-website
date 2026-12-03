@@ -864,7 +864,7 @@ function initHeroPromo() {
 // Horaires : dimanche=0, lundi=1, ..., samedi=6
 // [heureOuverture, heureFermeture] en heures décimales (17.5 = 17h30). null = fermé.
 const SCHEDULE = {
-  0: [12, 20.5], // dimanche
+  0: [12, 21], // dimanche
   1: null,       // lundi
   2: null,       // mardi
   3: [17, 21],   // mercredi

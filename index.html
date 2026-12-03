@@ -150,7 +150,7 @@
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": "Sunday",
         "opens": "12:00",
-        "closes": "20:30"
+        "closes": "21:00"
       }
     ],
     "acceptsReservations": true,
@@ -258,6 +258,7 @@
           {"@type":"MenuItem","name":"Café noir","image":"https://bochicacafebistro.ca/images/cafe-noir.webp","offers":{"@type":"Offer","price":"3.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Cappuccino","image":"https://bochicacafebistro.ca/images/cappuccino.webp","offers":{"@type":"Offer","price":"4.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Chocolat chaud","image":"https://bochicacafebistro.ca/images/chocolat-chaud.webp","offers":{"@type":"Offer","price":"4.50","priceCurrency":"CAD"}},
+          {"@type":"MenuItem","name":"Montellier","description":"Eau pétillante","offers":{"@type":"Offer","price":"3.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Coke · Coke Diète · Sprite · Fanta","image":"https://bochicacafebistro.ca/images/coca-cola.webp","offers":{"@type":"Offer","price":"3.25","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Jarritos","image":"https://bochicacafebistro.ca/images/jarritos.webp","offers":{"@type":"Offer","price":"3.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Colombiana ou Manzana","image":"https://bochicacafebistro.ca/images/colombiana.webp","offers":{"@type":"Offer","price":"3.75","priceCurrency":"CAD"}},
@@ -279,14 +280,14 @@
         "@type": "MenuSection",
         "name": "Bières, vins et spiritueux",
         "hasMenuItem": [
-          {"@type":"MenuItem","name":"Club Bochica — Lager 4%","description":"Notre bière maison","image":"https://bochicacafebistro.ca/images/club-bochica.webp","offers":{"@type":"Offer","price":"9.50","priceCurrency":"CAD"}},
+          {"@type":"MenuItem","name":"Club Bochica — Light Lager 4%","description":"Notre bière maison","image":"https://bochicacafebistro.ca/images/club-bochica.webp","offers":{"@type":"Offer","price":"9.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Heineken Sans alcool 0%","image":"https://bochicacafebistro.ca/images/heineken-00.webp","offers":{"@type":"Offer","price":"8.00","priceCurrency":"CAD"}},
-          {"@type":"MenuItem","name":"Labrosse INOX — Lager 5%","image":"https://bochicacafebistro.ca/images/labrosse-inox.webp","offers":{"@type":"Offer","price":"9.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Blanche ALPHA — Blanche Belge 5%","image":"https://bochicacafebistro.ca/images/alpha-blanche.webp","offers":{"@type":"Offer","price":"9.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Rousse ALPHA — Rousse Anglaise 5%","image":"https://bochicacafebistro.ca/images/alpha-rousse.webp","offers":{"@type":"Offer","price":"9.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Minuano ALPHA — Nano IPA 3.1%","image":"https://bochicacafebistro.ca/images/alpha-minuano.webp","offers":{"@type":"Offer","price":"10.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Briza ALPHA — Goyave & Tangerine 5.6%","image":"https://bochicacafebistro.ca/images/alpha-briza.webp","offers":{"@type":"Offer","price":"10.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Kona ALPHA — NEIPA 6.5%","image":"https://bochicacafebistro.ca/images/alpha-kona.webp","offers":{"@type":"Offer","price":"10.00","priceCurrency":"CAD"}},
+          {"@type":"MenuItem","name":"Cinzano","description":"Vermouth rouge, Italie","offers":{"@type":"Offer","price":"29.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Hungaria Mousseux","description":"Mousseux, Hongrie","image":"https://bochicacafebistro.ca/images/hungaria-mousseux.webp","offers":{"@type":"Offer","price":"35.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Porderi dal Nespoli","description":"Vin blanc, Italie","image":"https://bochicacafebistro.ca/images/porderi-dal-nespoli.webp","offers":{"@type":"Offer","price":"35.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Adega Panalva Dao","description":"Vin blanc, Portugal","image":"https://bochicacafebistro.ca/images/adega-panalva-dao.webp","offers":{"@type":"Offer","price":"35.00","priceCurrency":"CAD"}},
@@ -304,14 +305,15 @@
         "@type": "MenuSection",
         "name": "Desserts",
         "hasMenuItem": [
-          {"@type":"MenuItem","name":"Gelatina"},
+          {"@type":"MenuItem","name":"Alfajores","offers":{"@type":"Offer","price":"3.00","priceCurrency":"CAD"}},
+          {"@type":"MenuItem","name":"Arroz de leche","offers":{"@type":"Offer","price":"5.00","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Flan Maracuyá"},
+          {"@type":"MenuItem","name":"Flan de coco","offers":{"@type":"Offer","price":"5.50","priceCurrency":"CAD"}},
           {"@type":"MenuItem","name":"Brazo de Reina"},
           {"@type":"MenuItem","name":"Tres Leches"},
-          {"@type":"MenuItem","name":"Cheesecake"},
           {"@type":"MenuItem","name":"Pandebono","image":"https://bochicacafebistro.ca/images/pandebono.webp"},
           {"@type":"MenuItem","name":"Buñuelo"},
-          {"@type":"MenuItem","name":"Pain fromage","image":"https://bochicacafebistro.ca/images/pain-fromage.webp"}
+          {"@type":"MenuItem","name":"Pain au fromage","image":"https://bochicacafebistro.ca/images/pain-fromage.webp"}
         ]
       }
     ]
@@ -339,7 +341,7 @@
       "name": "Quelles sont les heures d'ouverture?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 20 h 30. Fermé le lundi et le mardi."
+        "text": "Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 21 h. Fermé le lundi et le mardi."
       }
     },
     {
@@ -758,10 +760,6 @@
           <div class="menu-card-name" data-fr="Café noir" data-en="Black Coffee" data-es="Café Negro">Café noir</div>
           <div class="menu-card-price" data-amount="3.5">3,50 $</div>
         </div>
-        <div class="menu-card reveal">
-          <div class="menu-card-name" data-fr="Café latté" data-en="Café Latte" data-es="Café Latté">Café latté</div>
-          <div class="menu-card-price" data-amount="4.5">4,50 $</div>
-        </div>
         <div class="menu-card reveal" data-photo="/images/cappuccino.webp">
           <div class="menu-card-name" data-fr="Cappuccino" data-en="Cappuccino" data-es="Cappuccino">Cappuccino</div>
           <div class="menu-card-price" data-amount="4.5">4,50 $</div>
@@ -772,6 +770,11 @@
         </div>
 
         <div class="menu-subsection-title b" data-fr="Boissons froides" data-en="Cold Drinks" data-es="Bebidas Frías">Boissons froides</div>
+        <div class="menu-card reveal">
+          <div class="menu-card-name">Montellier</div>
+          <div class="menu-card-desc" data-fr="Eau pétillante" data-en="Sparkling water" data-es="Agua con gas">Eau pétillante</div>
+          <div class="menu-card-price" data-amount="3">3 $</div>
+        </div>
         <div class="menu-card reveal" data-photo="/images/coca-cola.webp">
           <div class="menu-card-name" data-fr="Coke · Coke Diète · Sprite · Fanta" data-en="Coke · Diet Coke · Sprite · Fanta" data-es="Coke · Coke Diet · Sprite · Fanta">Coke · Coke Diète · Sprite · Fanta</div>
           <div class="menu-card-price" data-amount="3.25">3,25 $</div>
@@ -815,15 +818,11 @@
           <div class="menu-card-price" data-amount="6">6 $</div>
         </div>
         <div class="menu-card reveal">
-          <div class="menu-card-name" data-fr="Tamarin — Tamarindo" data-en="Tamarind" data-es="Tamarindo">Tamarin — Tamarindo</div>
-          <div class="menu-card-price" data-amount="6">6 $</div>
-        </div>
-        <div class="menu-card reveal">
           <div class="menu-card-name" data-fr="Fruit de la Passion — Maracuyá" data-en="Passion Fruit — Maracuyá" data-es="Maracuyá">Fruit de la Passion — Maracuyá</div>
           <div class="menu-card-price" data-amount="6.5">6,50 $</div>
         </div>
         <div class="menu-card reveal">
-          <div class="menu-card-name" data-fr="Corosol — Guanábana" data-en="Soursop — Guanábana" data-es="Guanábana">Corosol — Guanábana</div>
+          <div class="menu-card-name" data-fr="Corossol — Guanábana" data-en="Soursop — Guanábana" data-es="Guanábana">Corossol — Guanábana</div>
           <div class="menu-card-price" data-amount="6.5">6,50 $</div>
         </div>
       </div>
@@ -835,7 +834,7 @@
         <div class="menu-subsection-title y" data-fr="Mocktails" data-en="Mocktails" data-es="Mocktails">Mocktails</div>
         <div class="menu-card reveal">
           <div class="menu-card-name" data-fr="Mocktails" data-en="Mocktails" data-es="Mocktails">Mocktails</div>
-          <div class="menu-card-desc" data-fr="Chilli Mango, Margarita, Paloma, Gin Tonic, Mojito, Amaretto" data-en="Chilli Mango, Margarita, Paloma, Gin Tonic, Mojito, Amaretto" data-es="Chilli Mango, Margarita, Paloma, Gin Tonic, Mojito, Amaretto">Chilli Mango, Margarita, Paloma, Gin Tonic, Mojito, Amaretto</div>
+          <div class="menu-card-desc" data-fr="Chilli Mango, Margarita, Mojito" data-en="Chilli Mango, Margarita, Mojito" data-es="Chilli Mango, Margarita, Mojito">Chilli Mango, Margarita, Mojito</div>
           <div class="menu-card-price" data-amount="8">8 $</div>
         </div>
 
@@ -873,16 +872,6 @@
           <div class="menu-card-price" data-amount="12.5">12,50 $</div>
         </div>
         <div class="menu-card reveal">
-          <div class="menu-card-name">Paloma</div>
-          <div class="menu-card-desc" data-fr="Tequila, jus de pamplemousse, sprite" data-en="Tequila, grapefruit juice, sprite" data-es="Tequila, jugo de toronja, sprite">Tequila, jus de pamplemousse, sprite</div>
-          <div class="menu-card-price" data-amount="12.5">12,50 $</div>
-        </div>
-        <div class="menu-card reveal">
-          <div class="menu-card-name">Aguardiente Sour</div>
-          <div class="menu-card-desc" data-fr="Pisco sour à l'aguardiente colombien" data-en="Colombian aguardiente pisco sour" data-es="Pisco sour con aguardiente colombiano">Pisco sour à l'aguardiente colombien</div>
-          <div class="menu-card-price" data-amount="12.5">12,50 $</div>
-        </div>
-        <div class="menu-card reveal">
           <div class="menu-card-name">Passion Bochica</div>
           <div class="menu-card-desc" data-fr="Vodka, fruit de la passion, lime, tonic" data-en="Vodka, passion fruit, lime, tonic" data-es="Vodka, maracuyá, lima, tónica">Vodka, fruit de la passion, lime, tonic</div>
           <div class="menu-card-price" data-amount="12.5">12,50 $</div>
@@ -890,6 +879,11 @@
         <div class="menu-card reveal">
           <div class="menu-card-name">Mango Loco</div>
           <div class="menu-card-desc" data-fr="Tequila, triple sec, mangue, valentina, tonic" data-en="Tequila, triple sec, mango, valentina, tonic" data-es="Tequila, triple sec, mango, valentina, tónica">Tequila, triple sec, mangue, valentina, tonic</div>
+          <div class="menu-card-price" data-amount="12.5">12,50 $</div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-card-name">Piña Colada</div>
+          <div class="menu-card-desc" data-fr="Rhum, jus d'ananas, crème de coco, lime, panela" data-en="Rum, pineapple juice, coconut cream, lime, panela" data-es="Ron, jugo de piña, crema de coco, limón, panela">Rhum, jus d'ananas, crème de coco, lime, panela</div>
           <div class="menu-card-price" data-amount="12.5">12,50 $</div>
         </div>
         <div class="menu-card reveal">
@@ -901,15 +895,17 @@
         <div class="menu-subsection-title y" data-fr="Cafés alcoolisés" data-en="Spiked Coffees" data-es="Cafés con Alcohol">Cafés alcoolisés</div>
         <div class="menu-card reveal">
           <div class="menu-card-name">Carajillo</div>
+          <div class="menu-card-desc" data-fr="Espresso avec aguardiente et crème fouettée" data-en="Espresso with aguardiente and whipped cream" data-es="Espresso con aguardiente y crema batida">Espresso avec aguardiente et crème fouettée</div>
           <div class="menu-card-price" data-amount="9">9 $</div>
         </div>
         <div class="menu-card reveal">
           <div class="menu-card-name" data-fr="Amarula des Andes" data-en="Andean Amarula" data-es="Amarula de los Andes">Amarula des Andes</div>
+          <div class="menu-card-desc" data-fr="Espresso avec Amarula et crème fouettée" data-en="Espresso with Amarula and whipped cream" data-es="Espresso con Amarula y crema batida">Espresso avec Amarula et crème fouettée</div>
           <div class="menu-card-price" data-amount="9">9 $</div>
         </div>
         <div class="menu-card reveal">
           <div class="menu-card-name" data-fr="Espresso Quindio (Froid)" data-en="Espresso Quindio (Iced)" data-es="Espresso Quindío (Frío)">Espresso Quindio (Froid)</div>
-          <div class="menu-card-desc" data-fr="Version froide" data-en="Cold version" data-es="Versión fría">Version froide</div>
+          <div class="menu-card-desc" data-fr="Espresso, vodka, Kahlúa, panela · servi froid" data-en="Espresso, vodka, Kahlúa, panela · served cold" data-es="Espresso, vodka, Kahlúa, panela · servido frío">Espresso, vodka, Kahlúa, panela · servi froid</div>
           <div class="menu-card-price" data-amount="12.5">12,50 $</div>
         </div>
       </div>
@@ -920,7 +916,7 @@
       <div class="menu-grid">
         <div class="menu-subsection-title y" data-fr="Bières" data-en="Beers" data-es="Cervezas">Bières</div>
         <div class="menu-card reveal" data-photo="/images/club-bochica.webp">
-          <div class="menu-card-name">Club Bochica — Lager 4%</div>
+          <div class="menu-card-name">Club Bochica — Light Lager 4%</div>
           <div class="menu-card-desc" data-fr="Notre bière maison" data-en="Our house beer" data-es="Nuestra cerveza de la casa">Notre bière maison</div>
           <div class="menu-card-price" data-amount="9.5">9,50 $</div>
         </div>
@@ -928,10 +924,6 @@
           <div class="menu-card-name" data-fr="Heineken Sans alcool 0%" data-en="Heineken Non-Alcoholic 0%" data-es="Heineken Sin alcohol 0%">Heineken Sans alcool 0%</div>
           <div class="menu-card-desc" data-fr="Sans alcool" data-en="Alcohol-free" data-es="Sin alcohol">Sans alcool</div>
           <div class="menu-card-price" data-amount="8">8 $</div>
-        </div>
-        <div class="menu-card reveal" data-photo="/images/labrosse-inox.webp">
-          <div class="menu-card-name">Labrosse INOX — Lager 5%</div>
-          <div class="menu-card-price" data-amount="9.5">9,50 $</div>
         </div>
         <div class="menu-card reveal" data-photo="/images/alpha-blanche.webp">
           <div class="menu-card-name" data-fr="Blanche ALPHA — Blanche Belge 5%" data-en="Blanche ALPHA — Belgian White 5%" data-es="Blanche ALPHA — Blanca Belga 5%">Blanche ALPHA — Blanche Belge 5%</div>
@@ -955,6 +947,11 @@
         </div>
 
         <div class="menu-subsection-title b" data-fr="Vins & Mousseux" data-en="Wines & Sparkling" data-es="Vinos & Espumosos">Vins & Mousseux</div>
+        <div class="menu-card reveal">
+          <div class="menu-card-name">Cinzano</div>
+          <div class="menu-card-desc" data-fr="Vermouth rouge, Italie" data-en="Red vermouth, Italy" data-es="Vermut rojo, Italia">Vermouth rouge, Italie</div>
+          <div class="menu-card-price" data-amount="29">29 $</div>
+        </div>
         <div class="menu-card reveal" data-photo="/images/hungaria-mousseux.webp">
           <div class="menu-card-name">Hungaria Mousseux</div>
           <div class="menu-card-desc" data-fr="Hongrie" data-en="Hungary" data-es="Hungría">Hongrie</div>
@@ -977,7 +974,7 @@
         </div>
         <div class="menu-card reveal" data-photo="/images/altamente-jumilla.webp">
           <div class="menu-card-name">Altamente Jumilla</div>
-          <div class="menu-card-desc" data-fr="Rouge, France" data-en="Red, France" data-es="Tinto, Francia">Rouge, France</div>
+          <div class="menu-card-desc" data-fr="Jumilla rouge, Espagne" data-en="Jumilla red, Spain" data-es="Jumilla tinto, España">Jumilla rouge, Espagne</div>
           <div class="menu-card-price" data-amount="35">35 $</div>
         </div>
         <div class="menu-card reveal" data-photo="/images/cono-sur-pinot-noir.webp">
@@ -1016,12 +1013,23 @@
       <div class="menu-grid">
         <div class="menu-subsection-title y" data-fr="Desserts" data-en="Desserts" data-es="Postres">Desserts</div>
         <div class="menu-card reveal">
-          <div class="menu-card-name">Gelatina de Colores</div>
+          <div class="menu-card-name">Alfajores</div>
+          <div class="menu-card-desc" data-fr="3 $ chacun · 2 pour 5,50 $" data-en="$3 each · 2 for $5.50" data-es="3 $ c/u · 2 por 5,50 $">3 $ chacun · 2 pour 5,50 $</div>
+          <div class="menu-card-price" data-amount="3">3 $</div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-card-name">Arroz de leche</div>
+          <div class="menu-card-desc" data-fr="Riz au lait colombien" data-en="Colombian rice pudding" data-es="Arroz con leche colombiano">Riz au lait colombien</div>
           <div class="menu-card-price" data-amount="5">5 $</div>
         </div>
         <div class="menu-card reveal">
           <div class="menu-card-name">Flan de Maracuyá</div>
           <div class="menu-card-desc" data-fr="Flan au fruit de la passion" data-en="Passion fruit flan" data-es="Flan de maracuyá">Flan au fruit de la passion</div>
+          <div class="menu-card-price" data-amount="5.5">5,50 $</div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-card-name">Flan de coco</div>
+          <div class="menu-card-desc" data-fr="Flan à la noix de coco" data-en="Coconut flan" data-es="Flan de coco">Flan à la noix de coco</div>
           <div class="menu-card-price" data-amount="5.5">5,50 $</div>
         </div>
         <div class="menu-card reveal">
@@ -1032,10 +1040,6 @@
           <div class="menu-card-name">Torta de Tres Leches</div>
           <div class="menu-card-desc" data-fr="Gâteau trois laits" data-en="Three milk cake" data-es="Torta de tres leches">Gâteau trois laits</div>
           <div class="menu-card-price" data-amount="6.5">6,50 $</div>
-        </div>
-        <div class="menu-card reveal">
-          <div class="menu-card-name" data-fr="Gâteau fromage maison" data-en="Homemade Cheesecake" data-es="Pastel de Queso Casero">Gâteau fromage maison</div>
-          <div class="menu-card-price" data-amount="6">6 $</div>
         </div>
 
         <div class="menu-subsection-title b" data-fr="Pains" data-en="Breads" data-es="Panes">Pains</div>
@@ -1048,7 +1052,7 @@
           <div class="menu-card-price" data-amount="3">3 $</div>
         </div>
         <div class="menu-card reveal" data-photo="/images/pain-fromage.webp">
-          <div class="menu-card-name" data-fr="Pain fromage" data-en="Cheese Bread" data-es="Pan de Queso">Pain fromage</div>
+          <div class="menu-card-name" data-fr="Pain au fromage" data-en="Cheese Bread" data-es="Pan de Queso">Pain au fromage</div>
           <div class="menu-card-price" data-amount="4.25">4,25 $</div>
         </div>
         <div class="menu-card reveal">
@@ -1316,7 +1320,7 @@
       </details>
       <details class="faq-item">
         <summary class="faq-q" data-fr="Quelles sont les heures d&#x27;ouverture?" data-en="What are your opening hours?" data-es="¿Cuál es el horario?">Quelles sont les heures d&#x27;ouverture?</summary>
-        <p class="faq-a" data-fr="Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 20 h 30. Fermé le lundi et le mardi." data-en="Wednesday and Thursday 5 pm – 9 pm, Friday 12 pm – 10 pm, Saturday 12 pm – 10:30 pm and Sunday 12 pm – 8:30 pm. Closed Monday and Tuesday." data-es="Miércoles y jueves de 17:00 a 21:00, viernes de 12:00 a 22:00, sábado de 12:00 a 22:30 y domingo de 12:00 a 20:30. Cerrado lunes y martes.">Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 20 h 30. Fermé le lundi et le mardi.</p>
+        <p class="faq-a" data-fr="Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 21 h. Fermé le lundi et le mardi." data-en="Wednesday and Thursday 5 pm – 9 pm, Friday 12 pm – 10 pm, Saturday 12 pm – 10:30 pm and Sunday 12 pm – 9 pm. Closed Monday and Tuesday." data-es="Miércoles y jueves de 17:00 a 21:00, viernes de 12:00 a 22:00, sábado de 12:00 a 22:30 y domingo de 12:00 a 21:00. Cerrado lunes y martes.">Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 21 h. Fermé le lundi et le mardi.</p>
       </details>
       <details class="faq-item">
         <summary class="faq-q" data-fr="Quel type de cuisine sert Bochica?" data-en="What kind of food does Bochica serve?" data-es="¿Qué tipo de comida sirve Bochica?">Quel type de cuisine sert Bochica?</summary>
@@ -1392,7 +1396,7 @@
         </div>
         <div class="hours-row">
           <span class="hours-day" data-fr="Dimanche" data-en="Sunday" data-es="Domingo">Dimanche</span>
-          <span class="hours-time" data-fr="12h00 – 20h30" data-en="12 pm – 8:30 pm" data-es="12:00 – 20:30">12h00 – 20h30</span>
+          <span class="hours-time" data-fr="12h00 – 21h00" data-en="12 pm – 9 pm" data-es="12:00 – 21:00">12h00 – 21h00</span>
         </div>
       </div>
       <div class="contact-items">
@@ -1626,7 +1630,7 @@
   </div>
 </div>
 
-<script src="/js/main.js?v=20261202b"></script>
+<script src="/js/main.js?v=20261203a"></script>
 <script src="/js/consent.js?v=20261012a"></script>
 <!-- Vercel Web Analytics : statistiques de visites sans témoins (Loi 25 : aucun consentement requis, mentionné dans la politique). -->
 <script defer src="/_vercel/insights/script.js"></script>

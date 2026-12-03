@@ -24,9 +24,9 @@ FAQ = [
             "es": "¿Cuál es el horario?",
         },
         "a": {
-            "fr": "Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 20 h 30. Fermé le lundi et le mardi.",
-            "en": "Wednesday and Thursday 5 pm – 9 pm, Friday 12 pm – 10 pm, Saturday 12 pm – 10:30 pm and Sunday 12 pm – 8:30 pm. Closed Monday and Tuesday.",
-            "es": "Miércoles y jueves de 17:00 a 21:00, viernes de 12:00 a 22:00, sábado de 12:00 a 22:30 y domingo de 12:00 a 20:30. Cerrado lunes y martes.",
+            "fr": "Mercredi et jeudi de 17 h à 21 h, vendredi de 12 h à 22 h, samedi de 12 h à 22 h 30 et dimanche de 12 h à 21 h. Fermé le lundi et le mardi.",
+            "en": "Wednesday and Thursday 5 pm – 9 pm, Friday 12 pm – 10 pm, Saturday 12 pm – 10:30 pm and Sunday 12 pm – 9 pm. Closed Monday and Tuesday.",
+            "es": "Miércoles y jueves de 17:00 a 21:00, viernes de 12:00 a 22:00, sábado de 12:00 a 22:30 y domingo de 12:00 a 21:00. Cerrado lunes y martes.",
         },
     },
     {

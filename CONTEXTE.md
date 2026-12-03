@@ -41,7 +41,7 @@ Exportable vers **GoDaddy** (hébergement final) — fichiers statiques HTML/CSS
   - Jeudi : 17h00 – 21h00
   - Vendredi : 12h00 – 22h00
   - Samedi : 12h00 – 22h30
-  - Dimanche : 12h00 – 20h30
+  - Dimanche : 12h00 – 21h00 (depuis le 3 déc. 2026)
 - **Réseaux sociaux** :
   - Instagram : https://www.instagram.com/bochica_restaurantcol/
   - Facebook : https://www.facebook.com/61567223975718
@@ -343,6 +343,16 @@ Configurés dans `vercel.json` à la racine :
 - ⚠️ La CSP utilise `'unsafe-inline'` pour scripts/styles (nécessaire pour les onclick et les `<style>` inline du `privacy.html`). À durcir plus tard via nonces si besoin (Vercel-specific).
 
 ## 📝 CHANGELOG
+
+### 3 décembre 2026 (b) — Dimanche : fermeture à 21 h (au lieu de 20 h 30)
+- Tableau des horaires, Schema.org `openingHoursSpecification`, FAQ (`tools/faq_data.py` + JSON-LD), `SCHEDULE` dans `main.js` (badge Ouvert/Fermé). Cache `main.js?v=20261203a`. EN/ES régénérés
+- ⚠️ À faire hors site : fiche Google (Business Profile) et horaire de la campagne Google Ads (dim. 10 h–20 h)
+
+### 3 décembre 2026 — Breuvages, cocktails, bières, desserts : retrait de ce qui n'est plus au menu (PDF `Menu-Boissons.pdf`, déc. 2026)
+- Retirés (cartes + JSON-LD + sitemap) : Café latté, jus Tamarin, cocktails Paloma et Aguardiente Sour, bière Labrosse INOX, Gelatina de colores, Gâteau fromage maison
+- Mocktails : « Chilli Mango, Margarita, Mojito » (Paloma, Gin Tonic et Amaretto retirés). EN/ES régénérés
+- Ajoutés (cartes + JSON-LD, sans photo pour l'instant) : Montellier (eau pétillante, 3 $), Piña Colada (12,50 $), Cinzano (vermouth rouge, 29 $), Alfajores (3 $ · 2 pour 5,50 $), Arroz de leche (5 $), Flan de coco (5,50 $)
+- Corrigés selon le PDF : Altamente « Jumilla rouge, Espagne » ; Espresso Quindío froid « espresso, vodka, Kahlúa, panela » ; descriptions de Carajillo et Amarula des Andes ; Club Bochica « Light Lager 4% » ; « Corossol » ; « Pain au fromage ». JSON-LD : Cheesecake retiré
 
 ### 2 décembre 2026 (b) — Option végé mise en évidence (encadré vert)
 - Bol Medellín et Bol Cali 2.0 : l'option végé n'est plus à la fin de la description ; elle est dans un encadré vert pâle avec une feuille (`<div class="menu-card-veg">` sous `.menu-card-desc`, texte FR/EN/ES avec « Option végé · 19 $ » en gras). Aussi recopié dans la modale du plat (`#dish-modal-veg`, `openDish()`). Pour l'ajouter à un autre plat : copier ce `div` dans sa carte
